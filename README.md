@@ -1,16 +1,31 @@
-## Hi there 👋
+ECZOPOR(1)                                 User Commands                                ECZOPOR(1)
 
-<!--
-**ECzopor/ECzopor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<span style="color: #ffb6c1">NAME</span>
+       ECzopor(she/her)
 
-Here are some ideas to get you started:
+SYNOPSIS
+       ECzopor [OPTION]... [FILE]...
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+DESCRIPTION
+      Hello! I'm a Computer Science student expanding my knowledge in software engineering. I love tackling problem-solving challenges, building my own projects, and exploring groundbreaking technologies!
+      
+OPTIONS
+      -L, --languages
+          C++, C, Python, SQL
+      -R, --reallanguages
+          Polish (Native), English
+      -F, --frameworks
+          Qt, ROS2, PostgreSQL
+      -T, -tools
+          PostgreSQL, UNIX
+      -I, --interests
+          Operating Systems, Algorithms, Linux Ricing
+      -i, -IDE
+        Neovim, VS Code, CLion
+
+EXAMPLES
+      ECzopor/digital-wardrobe
+          Desktop app that will help me organize my clothes:] Made with C++ and Qt!
+
+      ECzopor/morpheus-kernel 
+          A project still under development, that will help my understand operating system internals and architecture better
