@@ -1,4 +1,4 @@
-```diff
+```
 ECZOPOR(1)                      User Commands                      ECZOPOR(1)
 
 @@ NAME @@
@@ -12,7 +12,7 @@ ECZOPOR(1)                      User Commands                      ECZOPOR(1)
        engineering. I love tackling problem-solving challenges, building my own 
        projects, and exploring groundbreaking technologies!
 
-@@ OPTIONS @@
+$${\color{hotpink}\text{OPTIONS}}$$
        -L, --languages
               C++, C, Python, SQL
 
@@ -31,7 +31,7 @@ ECZOPOR(1)                      User Commands                      ECZOPOR(1)
        -i, --ide
               Neovim, VS Code, CLion
 
-@@ EXAMPLES @@
+$${\color{hotpink}\text{EXAMPLES}}$$
        ECzopor/digital-wardrobe
               Desktop app that will help me organize my clothes:] Made with C++ and Qt!
 
