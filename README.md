@@ -1,1 +1,1 @@
-![ECzopor Terminal](./terminal.svg)
+![ECzopor Terminal](./term.svg)
