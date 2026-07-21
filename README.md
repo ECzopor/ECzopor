@@ -1,18 +1,22 @@
 ```
-ECZOPOR(1)                      User Commands                      ECZOPOR(1)
-
-@@ NAME @@
+ECZOPOR(1)    `                  User Commands                      ECZOPOR(1)
+```
+$${\color{hotpink}\text{NAME}}$$
+```
        ECzopor (she/her)
-
-@@ SYNOPSIS @@
+```
+$${\color{hotpink}\text{SYNOPSIS}}$$
+```
        ECzopor [OPTION]... [FILE]...
-
-@@ DESCRIPTION @@
+```
+$${\color{hotpink}\text{DESCRIPTION}}$$
+```
        Hello! I'm a Computer Science student expanding my knowledge in software 
        engineering. I love tackling problem-solving challenges, building my own 
        projects, and exploring groundbreaking technologies!
-
+```
 $${\color{hotpink}\text{OPTIONS}}$$
+```
        -L, --languages
               C++, C, Python, SQL
 
@@ -30,8 +34,9 @@ $${\color{hotpink}\text{OPTIONS}}$$
 
        -i, --ide
               Neovim, VS Code, CLion
-
+```
 $${\color{hotpink}\text{EXAMPLES}}$$
+```
        ECzopor/digital-wardrobe
               Desktop app that will help me organize my clothes:] Made with C++ and Qt!
 
