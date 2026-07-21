@@ -1,6 +1,6 @@
+```
 ECZOPOR(1)                                 User Commands                                ECZOPOR(1)
 
-<span style="color: #ffb6c1">NAME</span>
        ECzopor(she/her)
 
 SYNOPSIS
@@ -29,3 +29,4 @@ EXAMPLES
 
       ECzopor/morpheus-kernel 
           A project still under development, that will help my understand operating system internals and architecture better
+```
