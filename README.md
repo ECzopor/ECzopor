@@ -13,17 +13,22 @@ ECZOPOR(1)                      User Commands                      ECZOPOR(1)
        projects, and exploring groundbreaking technologies!
 
 @@ OPTIONS @@
-+     -L, --languages
+       -L, --languages
               C++, C, Python, SQL
-+     -R, --reallanguages
+
+       -R, --reallanguages
               Polish (Native), English
-+     -F, --frameworks
+
+       -F, --frameworks
               Qt, ROS2
-+     -T, --tools
+
+       -T, --tools
               PostgreSQL, UNIX
-+     -I, --interests
+
+       -I, --interests
               Operating Systems, Algorithms, Linux Ricing
-+     -i, --ide
+
+       -i, --ide
               Neovim, VS Code, CLion
 
 @@ EXAMPLES @@
